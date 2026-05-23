@@ -1,0 +1,68 @@
+:root {
+  --bg: #f3f4f6;
+  --panel: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --primary: #0f766e;
+  --danger: #b91c1c;
+  --warn: #c2410c;
+  --ok: #1d4ed8;
+  font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: radial-gradient(circle at top right, #dbeafe, transparent 35%), var(--bg);
+  color: var(--text);
+}
+
+.container { max-width: 920px; margin: 0 auto; padding: 24px; }
+.panel {
+  background: var(--panel);
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+h1,h2,h3,h4 { margin: 0 0 8px; }
+p { color: var(--muted); }
+label { display: block; margin-bottom: 12px; font-size: 14px; }
+input,textarea {
+  width: 100%; margin-top: 6px; border: 1px solid #cbd5e1;
+  border-radius: 10px; padding: 10px; font: inherit;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+}
+button.danger { background: var(--danger); }
+button:disabled { opacity: 0.7; cursor: not-allowed; }
+
+.hero { max-width: 640px; margin: 50px auto; }
+.task-list { display: grid; gap: 10px; }
+.task-card { border: 1px solid #e2e8f0; border-radius: 12px; padding: 12px; }
+.task-card header { display: flex; justify-content: space-between; align-items: center; }
+.actions { margin-top: 10px; display: flex; gap: 8px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.tabs .active { background: #0ea5e9; }
+.row { display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.error { color: var(--danger); }
+.empty { color: var(--muted); }
+
+.badge { font-size: 12px; padding: 4px 8px; border-radius: 999px; color: white; }
+.badge.overdue { background: var(--danger); }
+.badge.today_tomorrow { background: var(--warn); }
+.badge.upcoming { background: var(--ok); }
+
+.reminder { border-left: 6px solid var(--warn); }
+
+@media (max-width: 640px) {
+  .container { padding: 16px; }
+}
